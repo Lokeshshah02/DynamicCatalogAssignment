@@ -3,7 +3,7 @@ import { Link, useNavigate } from 'react-router-dom';
 import { ShoppingBag, Search, X } from 'lucide-react';
 import { useCatalog } from '../context/CatalogContext';
 import { motion, AnimatePresence } from 'framer-motion';
-import './Header.css';
+import './header.css';
 
 const Header: React.FC = () => {
   const { searchTerm, setSearchTerm } = useCatalog();

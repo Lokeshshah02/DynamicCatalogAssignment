@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import type { Product } from '../types';
 import { ArrowRight } from 'lucide-react';
-import './ProductCard.css';
+import './productCard.css';
 
 interface ProductCardProps {
   product: Product;

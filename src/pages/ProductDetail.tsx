@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { useCatalog } from '../context/CatalogContext';
 import { motion } from 'framer-motion';
 import { ChevronLeft, Info, CheckCircle2 } from 'lucide-react';
-import './ProductDetail.css';
+import './productDetail.css';
 
 const ProductDetail: React.FC = () => {
   const { id } = useParams<{ id: string }>();

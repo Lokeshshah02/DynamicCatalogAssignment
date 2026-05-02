@@ -1,7 +1,7 @@
 import React from 'react';
 import ProductCard from './ProductCard';
 import { motion } from 'framer-motion';
-import './CategorySection.css';
+import './categorySection.css';
 import type { Product } from '../types';
 
 interface CategorySectionProps {

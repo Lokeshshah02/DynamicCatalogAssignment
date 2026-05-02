@@ -2,7 +2,7 @@ import React from 'react';
 import { useCatalog } from '../context/CatalogContext';
 import CategorySection from '../components/CategorySection';
 import { motion, AnimatePresence } from 'framer-motion';
-import './Home.css';
+import './home.css';
 
 const Home: React.FC = () => {
   const { filteredProducts, categories, loading, error, searchTerm } = useCatalog();
